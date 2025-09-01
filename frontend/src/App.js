@@ -5,6 +5,8 @@ import './App.css';
 import AnimatedBackground from './components/AnimatedBackground';
 import Sidebar from './components/Sidebar';
 import Dashboard from './components/Dashboard';
+import AboutUs from './components/AboutUs';
+import FAQ from './components/FAQ';
 import { Toaster } from './components/ui/sonner';
 
 // Placeholder components for other tabs
@@ -41,28 +43,6 @@ const Notifications = () => (
   </motion.div>
 );
 
-const About = () => (
-  <motion.div
-    initial={{ opacity: 0, y: 20 }}
-    animate={{ opacity: 1, y: 0 }}
-    className="text-white"
-  >
-    <h2 className="text-3xl font-bold mb-4">About Us</h2>
-    <p className="text-gray-400">About section coming soon...</p>
-  </motion.div>
-);
-
-const FAQ = () => (
-  <motion.div
-    initial={{ opacity: 0, y: 20 }}
-    animate={{ opacity: 1, y: 0 }}
-    className="text-white"
-  >
-    <h2 className="text-3xl font-bold mb-4">FAQ</h2>
-    <p className="text-gray-400">FAQ section coming soon...</p>
-  </motion.div>
-);
-
 const Settings = () => (
   <motion.div
     initial={{ opacity: 0, y: 20 }}
@@ -89,7 +69,7 @@ function App() {
       case 'notifications':
         return <Notifications />;
       case 'about':
-        return <About />;
+        return <AboutUs />;
       case 'faq':
         return <FAQ />;
       case 'settings':
