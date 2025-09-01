@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Heart, Award, Users, MapPin, Calendar, Mail } from 'lucide-react';
+import { Heart, Award, Users, MapPin, Calendar, Mail, Sparkles } from 'lucide-react';
 import { universalData } from '../../data/universalMockData';
 
 const AboutUs = () => {
