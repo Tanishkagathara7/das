@@ -47,10 +47,11 @@ const MetricCard = ({ metric, delay = 0 }) => {
         ease: [0.25, 0.1, 0.25, 1] 
       }}
       whileHover={{ 
-        y: -8,
+        y: -12,
+        scale: 1.02,
         transition: { duration: 0.3, ease: "easeOut" }
       }}
-      className="group"
+      className="group cursor-pointer"
     >
       <div className="relative overflow-hidden rounded-2xl bg-white/50 dark:bg-gray-900/50 backdrop-blur-xl border border-gray-200/50 dark:border-gray-800/50 p-6 shadow-sm hover:shadow-xl transition-all duration-500">
         {/* Subtle gradient overlay */}
